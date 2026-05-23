@@ -1,0 +1,5 @@
+.DS_Store
+.venv/
+boq_result.csv
+boq_result.json
+boq_result.xlsx
